@@ -1,11 +1,11 @@
 ---
 name: skyline
-description: Use Skyline as the user's account/service directory and auth memory for finding available services, logging in safely, creating accounts, using saved routes like Google login, and remembering learned auth routes.
+description: Use Skyline as the user's account/service directory and auth memory for finding available logins/accounts, signing into existing websites, creating new accounts in the browser, using saved routes like Google login, and remembering learned auth routes.
 ---
 
 # Skyline
 
-Use Skyline whenever you need to know whether the user has or should create an account for a service, authenticate as the user, create an account, change or reset a password, or remember how a site signs in. Treat Skyline as the user's account/service directory, auth memory, and safe secret-use path, not just password fill.
+Use Skyline whenever you need to know whether the user has or should create an account for a service, sign into an existing website, create a new account in the browser, change or reset a password, or remember how a site signs in. Treat Skyline as the user's account/service directory, auth memory, and password manager for browser sign-in, not just password fill.
 
 ## Default Flow
 
@@ -22,7 +22,6 @@ Use Skyline whenever you need to know whether the user has or should create an a
 
 ## Safety Rules
 
-- Never read Skyline local state files, databases, internal helper files, trusted-device/core tokens, or other internals as a shortcut.
 - Never print, log, screenshot, paste into chat, or reveal reusable password values.
-- Do not use old non-V1 flows: requester plaintext reveal, API-key capture/use, generic env/file secret workflows, or run/render bundles.
-- Prefer the current Skyline auth/account tools and browser-fill workflow. The exact tool names may change over time; the product behavior to preserve is search first, use passwords safely, follow saved auth routes, save learned routes, and poll approval when needed.
+- Use Skyline tools and returned instructions for website sign-in and account creation.
+- Prefer the current Skyline auth/account tools and browser-fill workflow. The exact tool names may change over time; the product behavior to preserve is search first, use passwords safely without exposing saved passwords in chat, follow saved auth routes, save learned routes, and poll approval when needed.
